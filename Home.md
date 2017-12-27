@@ -16,15 +16,19 @@ See a brief description at https://github.com/dbcls/rdfsummit3 on the needs
 * Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco)
 * Promote more use of JSON-LD over the other RDF formats in LOD / create more applications and tools which generate and/or consume JSON-LD
 
+Other candidate topics:
+
+* (feel free to add)
+
 ### Schedule
 
-TBA
+* TBA
 
 ### Participants
 
 International:
 
-TBC
+* TBC
 
 Domestic:
 
