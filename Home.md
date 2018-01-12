@@ -2,11 +2,11 @@ Welcome to the rdfsummit3 wiki!
 
 ## Sumamry
 
-* Dates: Feb 5-9 or Feb 19-23, 2018 (TBD)
-* Venue: Kyoto or Chiba/Tokyo
+* Dates: March 19-23, 2018
+* Venue: Kyoto University
 * Accommodation: TBD
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
-* Co-host: Kyoto University?
+* Co-host: Kyoto University
 
 ## Objectives
 
