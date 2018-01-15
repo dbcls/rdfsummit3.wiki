@@ -36,6 +36,8 @@ Other candidate topics:
 * March 23 (Fri)
   * 9:00-12:00 Hackathon
   * 13:00-18:00 Wrap-up, Summary
+* March 24 (Sat)
+  * Departure from Japan, Clean-up
 
 ### Participants
 
