@@ -1,6 +1,6 @@
 Welcome to the rdfsummit3 wiki!
 
-## Sumamry
+## Summary
 
 * Dates: March 19-23, 2018
 * Venue: Kyoto University
