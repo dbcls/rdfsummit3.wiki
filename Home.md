@@ -10,7 +10,7 @@ Welcome to the rdfsummit3 wiki!
 
 ## Objectives
 
-See a brief description at https://github.com/dbcls/rdfsummit3 on the needs
+See a brief description at https://github.com/dbcls/rdfsummit3 on the needs.
 
 * Standardize representation of genome variation in RDF in addition to FALDO (as we did in the 1st RDF summit)
 * Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco), tissues and cells.
