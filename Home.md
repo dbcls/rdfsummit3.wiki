@@ -13,31 +13,51 @@ Welcome to the rdfsummit3 wiki!
 See a brief description at https://github.com/dbcls/rdfsummit3 on the needs
 
 * Standardize representation of genome variation in RDF in addition to FALDO (as we did in the 1st RDF summit)
-* Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco)
+* Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco), tissues and cells.
 * Promote more use of JSON-LD over the other RDF formats in LOD / create more applications and tools which generate and/or consume JSON-LD
 
 Other candidate topics:
 
-* (feel free to add)
+* Transitions of HTTP to HTTPS URIs in RDF datasets (How?)
+* Implementation of *Real* Linked Open Data with Identifiers.org URIs
+* Envision the future of international collaborations on integrated RDF datasets (e.g., EBI RDF Platform <-> NBDC RDF Portal)
 
 ### Schedule
 
-* TBA
+* March 18 (Sun)
+  * Arrival to Japan, Reception?
+* March 19 (Mon)
+  * 9:00-12:00 Briefing at the hotel
+  * 13:00-13:30 Set-up
+  * 13:30-14:00 Registration
+  * 14:00-18:00 Seminar
+* March 20-22 (Tue)
+  * 9:00-18:00 Hackathon
+* March 23 (Fri)
+  * 9:00-12:00 Hackathon
+  * 13:00-18:00 Wrap-up, Summary
 
 ### Participants
 
 International:
 
+* Jerven Bolleman (SIB)
+* Simon Jupp (EBI)
+* Nick Juty (Manchester)
+* David Steinberg (UCSC)
 * TBC
 
 Domestic:
 
-* Toshiaki Katayama (DBCLS, Japan)
-* Shuichi Kawashima (DBCLS, Japan)
+* Toshiaki Katayama (DBCLS)
+* Shuichi Kawashima (DBCLS)
+* Mayumi Kamada (Kyoto University)
+* Soichi Ogishima (Tohoku University)
 * TBC
 
 ### Organizers
 
-* Toshiaki Katayama (DBCLS, Japan)
-* Shuichi Kawashima (DBCLS, Japan)
+* Toshiaki Katayama (DBCLS)
+* Shuichi Kawashima (DBCLS)
+* Mayumi Kamada (Kyoto University)
 
