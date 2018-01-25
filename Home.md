@@ -43,10 +43,11 @@ Other candidate topics:
 
 International:
 
-* Jerven Bolleman (SIB)
-* Simon Jupp (EBI)
-* Nick Juty (Manchester)
-* David Steinberg (UCSC)
+* Jerven Bolleman (SIB) - UniProt
+* Simon Jupp (EBI) - EBI RDF
+* Nick Juty (Manchester) - Identifiers.org
+* David Steinberg (UCSC) - GA4GH API
+* Matthew Solomonson (Broad) - ExAC/gnomAD
 * TBC
 
 Domestic:
