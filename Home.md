@@ -18,7 +18,7 @@ See a brief description at https://github.com/dbcls/rdfsummit3 on the needs.
 * Implementation of *Real* Linked Open Data with Identifiers.org URIs
   * Promote more use of JSON-LD over the other RDF formats in LOD / create more applications and tools which generate and/or consume JSON-LD
   * Transitions of HTTP to HTTPS URIs in RDF datasets (How?)
-  * Envision the future of international collaborations on integrated RDF datasets (e.g., EBI RDF Platform <-> NBDC RDF Portal)
+  * Envision the future of international collaborations on integrated RDF datasets (e.g., EBI RDF Platform <-> NBDC RDF Portal), hopefully on the Cloud.
 
 ### Schedule
 
