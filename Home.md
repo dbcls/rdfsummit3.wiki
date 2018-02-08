@@ -14,6 +14,7 @@ See a brief description at https://github.com/dbcls/rdfsummit3 on the needs.
 
 * Standardize representation of genome variation in RDF in addition to FALDO (as we did in the 1st RDF summit)
   * Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco), tissues and cells.
+  * Review the developed biomedical RDF datasets (draft http://med2rdf.org/) for integrated use.
 * Implementation of *Real* Linked Open Data with Identifiers.org URIs
   * Promote more use of JSON-LD over the other RDF formats in LOD / create more applications and tools which generate and/or consume JSON-LD
   * Transitions of HTTP to HTTPS URIs in RDF datasets (How?)
