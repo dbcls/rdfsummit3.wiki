@@ -45,7 +45,6 @@ International:
 * Simon Jupp (EBI) - EBI RDF
 * Nick Juty (Manchester) - Identifiers.org
 * David Steinberg (UCSC) - GA4GH API
-* Matthew Solomonson (Broad) - ExAC/gnomAD
 * TBC
 
 Domestic:
