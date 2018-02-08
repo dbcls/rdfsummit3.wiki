@@ -4,7 +4,7 @@ Welcome to the rdfsummit3 wiki!
 
 * Dates: March 19-23, 2018
 * Venue: Kyoto University
-* Accommodation: [Unizo Inn Kyoto](http://www.unizo-hotel.co.jp/en/inn-kyoto.k/) Kawaramachi Shijo (Central Kyoto)
+* Accommodation: [Unizo Inn Kyoto](http://www.unizo-hotel.co.jp/en/inn-kyoto.k/) Kawaramachi Shijo (central Kyoto)
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
 * Co-host: Kyoto University
 
