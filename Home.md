@@ -13,14 +13,11 @@ Welcome to the rdfsummit3 wiki!
 See a brief description at https://github.com/dbcls/rdfsummit3 on the needs.
 
 * Standardize representation of genome variation in RDF in addition to FALDO (as we did in the 1st RDF summit)
-* Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco), tissues and cells.
-* Promote more use of JSON-LD over the other RDF formats in LOD / create more applications and tools which generate and/or consume JSON-LD
-
-Other candidate topics:
-
-* Transitions of HTTP to HTTPS URIs in RDF datasets (How?)
+  * Standardize the URIs for human chromosomes (draft https://github.com/med2rdf/hco), tissues and cells.
 * Implementation of *Real* Linked Open Data with Identifiers.org URIs
-* Envision the future of international collaborations on integrated RDF datasets (e.g., EBI RDF Platform <-> NBDC RDF Portal)
+  * Promote more use of JSON-LD over the other RDF formats in LOD / create more applications and tools which generate and/or consume JSON-LD
+  * Transitions of HTTP to HTTPS URIs in RDF datasets (How?)
+  * Envision the future of international collaborations on integrated RDF datasets (e.g., EBI RDF Platform <-> NBDC RDF Portal)
 
 ### Schedule
 
