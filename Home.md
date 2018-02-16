@@ -45,6 +45,7 @@ International:
 * Simon Jupp (EBI) - EBI RDF
 * Nick Juty (Manchester) - Identifiers.org
 * David Steinberg (UCSC) - GA4GH API
+* Erik Garrison (Sanger) - vg
 * TBC
 
 Domestic:
