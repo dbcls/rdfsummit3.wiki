@@ -55,6 +55,9 @@ Domestic:
 * Shuichi Kawashima (DBCLS)
 * Mayumi Kamada (Kyoto University)
 * Soichi Ogishima (Tohoku University)
+* Toshiyuki Yokoyama (Tokyo University)
+* Yoritaka Harazono (Tokyo University)
+* Shuho Ohwada (Tokyo Institute of Technology)
 * TBC
 
 ### Organizers
