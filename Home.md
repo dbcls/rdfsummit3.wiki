@@ -58,6 +58,7 @@ Domestic:
 * Toshiyuki Yokoyama (Tokyo University)
 * Yoritaka Harazono (Tokyo University)
 * Shuho Ohwada (Tokyo Institute of Technology)
+* Yasunori Yamamoto (DBCLS)
 * TBC
 
 ### Organizers
