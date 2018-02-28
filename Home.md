@@ -53,12 +53,13 @@ Domestic:
 
 * Toshiaki Katayama (DBCLS)
 * Shuichi Kawashima (DBCLS)
+* Yasunori Yamamoto (DBCLS)
 * Mayumi Kamada (Kyoto University)
 * Soichi Ogishima (Tohoku University)
+* Hajime Suzuki (Tokyo University)
 * Toshiyuki Yokoyama (Tokyo University)
 * Yoritaka Harazono (Tokyo University)
 * Shuho Ohwada (Tokyo Institute of Technology)
-* Yasunori Yamamoto (DBCLS)
 * TBC
 
 ### Organizers
