@@ -47,6 +47,7 @@ International:
 * Nick Juty (Manchester) - Identifiers.org
 * David Steinberg (UCSC) - GA4GH API
 * Erik Garrison (Sanger) - vg
+* Chunlei Wu (Scripps) - smartAPI
 * TBC
 
 Domestic:
