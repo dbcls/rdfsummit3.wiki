@@ -3,7 +3,7 @@ Welcome to the rdfsummit3 wiki!
 ## Summary
 
 * Dates: March 19-23, 2018
-* Venue: Kyoto University ([Sugiura Regional Medical Research Center](http://www.med.kyoto-u.ac.jp/blog/japan/ghs-topic/scrc/), 1F Terrace room)
+* Venue: Kyoto University ([Sugiura Community Care Research Center](https://www.kyoto-u.ac.jp/en/access/university-hospital-campus-map.html), 1F Terrace room)
 * Accommodation: [Unizo Inn Kyoto](http://www.unizo-hotel.co.jp/en/inn-kyoto.k/) Kawaramachi Shijo (central Kyoto)
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
 * Co-host: Kyoto University
