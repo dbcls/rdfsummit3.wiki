@@ -61,7 +61,7 @@ Domestic:
 * Toshiyuki Yokoyama (Tokyo University)
 * Yoritaka Harazono (Tokyo University)
 * Shuho Ohwada (Tokyo Institute of Technology)
-* Susumu Gogo (DBCLS) 
+* Susumu Goto (DBCLS) 
 * Tazro Ohta (DBCLS) Thu&Fri only
 * TBC
 
