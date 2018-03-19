@@ -30,7 +30,7 @@ See a brief description at https://github.com/dbcls/rdfsummit3 on the needs.
   * 13:00-13:30 Set-up
   * 13:30-14:00 Registration
   * 14:00-18:00 Seminar
-* March 20-22 (Tue)
+* March 20-22 (Tue-Thu)
   * 9:00-18:00 Hackathon
 * March 23 (Fri)
   * 9:00-12:00 Hackathon
