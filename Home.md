@@ -8,6 +8,11 @@ Welcome to the rdfsummit3 wiki!
 * Host: Database Center for Life Science ([DBCLS](http://dbcls.rois.ac.jp))
 * Co-host: Kyoto University
 
+## Results
+
+* [Discussion notes](https://docs.google.com/document/d/1bAqxy7_LwUmJ42IYzvujVAotnR1oo5saXfCJJN4Dgdk/edit?usp=sharing)
+* [Wrap up slides](https://docs.google.com/presentation/d/1Vq3Rmjf9Xn56MsBbikLAHuHO9biDCHr6p9uPMx-i-7k/edit#slide=id.p)
+
 ## Objectives
 
 See a brief description at https://github.com/dbcls/rdfsummit3 on the needs.
