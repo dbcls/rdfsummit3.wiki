@@ -53,7 +53,6 @@ International:
 * David Steinberg (UCSC) - GA4GH API
 * Erik Garrison (Sanger) - vg
 * Chunlei Wu (Scripps) - smartAPI
-* TBC
 
 Domestic:
 
@@ -68,7 +67,7 @@ Domestic:
 * Shuho Ohwada (Tokyo Institute of Technology)
 * Susumu Goto (DBCLS) 
 * Tazro Ohta (DBCLS) Thu&Fri only
-* TBC
+* Students from Kyoto U etc.
 
 ### Organizers
 
